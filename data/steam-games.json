@@ -158,6 +158,20 @@
     }
   },
   {
+    "appid": 552520,
+    "name": "Far Cry 5",
+    "hours": 12.3,
+    "header": "https://cdn.cloudflare.steamstatic.com/steam/apps/552520/header.jpg",
+    "achievements": {
+      "total": 13,
+      "icons": [
+        "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/552520/88d5b65420bf48a8a5020ed1f62a71b951ec12b1.jpg",
+        "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/552520/ef858fe080998ee9c3ae956110982b539e6d6329.jpg",
+        "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/552520/d00dc06520d3023348f4a7a0c9823521176b1447.jpg"
+      ]
+    }
+  },
+  {
     "appid": 242760,
     "name": "The Forest",
     "hours": 10.8,
@@ -168,20 +182,6 @@
         "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/242760/519b16b82a539478198db74007f55801a3d669ab.jpg",
         "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/242760/765a83fa484c44da37e2009e21946fcb6250f38e.jpg",
         "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/242760/42d8a71cb24b2ae56471fc78743f772dfcd858f5.jpg"
-      ]
-    }
-  },
-  {
-    "appid": 552520,
-    "name": "Far Cry 5",
-    "hours": 10.8,
-    "header": "https://cdn.cloudflare.steamstatic.com/steam/apps/552520/header.jpg",
-    "achievements": {
-      "total": 13,
-      "icons": [
-        "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/552520/88d5b65420bf48a8a5020ed1f62a71b951ec12b1.jpg",
-        "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/552520/ef858fe080998ee9c3ae956110982b539e6d6329.jpg",
-        "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/552520/d00dc06520d3023348f4a7a0c9823521176b1447.jpg"
       ]
     }
   },
