@@ -160,14 +160,14 @@
   {
     "appid": 552520,
     "name": "Far Cry 5",
-    "hours": 16,
+    "hours": 17.1,
     "header": "https://cdn.cloudflare.steamstatic.com/steam/apps/552520/header.jpg",
     "achievements": {
-      "total": 14,
+      "total": 17,
       "icons": [
-        "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/552520/5195fc6f00e138f127084cca30c2275c8ad39e01.jpg",
-        "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/552520/88d5b65420bf48a8a5020ed1f62a71b951ec12b1.jpg",
-        "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/552520/ef858fe080998ee9c3ae956110982b539e6d6329.jpg"
+        "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/552520/29eb23b6f798e9b0fc593fbfb6a1b9cbc134f2fc.jpg",
+        "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/552520/114c7e1ec249c656759601d9a461f33c5027a71d.jpg",
+        "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/552520/20a24afe07268d5cba289527200a1807df14b40d.jpg"
       ]
     }
   },
@@ -229,6 +229,20 @@
     "name": "Universe Sandbox",
     "hours": 3.2,
     "header": "https://cdn.cloudflare.steamstatic.com/steam/apps/230290/header.jpg"
+  },
+  {
+    "appid": 473690,
+    "name": "Absolver",
+    "hours": 2.7,
+    "header": "https://cdn.cloudflare.steamstatic.com/steam/apps/473690/header.jpg",
+    "achievements": {
+      "total": 3,
+      "icons": [
+        "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/473690/9f6315054b4ba9c22ad0477af8ac7bd87793b515.jpg",
+        "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/473690/b671a4e1cf0849ec92773e6fcb8803f442c3a7af.jpg",
+        "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/473690/a36ffb8d55ff03ef6fa7d8544b05e96ded91292f.jpg"
+      ]
+    }
   },
   {
     "appid": 108600,
