@@ -30,7 +30,7 @@
   {
     "appid": 3527290,
     "name": "PEAK",
-    "hours": 74,
+    "hours": 75.8,
     "header": "https://cdn.cloudflare.steamstatic.com/steam/apps/3527290/header.jpg",
     "achievements": {
       "total": 64,
@@ -212,6 +212,20 @@
     "header": "https://cdn.cloudflare.steamstatic.com/steam/apps/2881650/header.jpg"
   },
   {
+    "appid": 473690,
+    "name": "Absolver",
+    "hours": 3.7,
+    "header": "https://cdn.cloudflare.steamstatic.com/steam/apps/473690/header.jpg",
+    "achievements": {
+      "total": 3,
+      "icons": [
+        "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/473690/9f6315054b4ba9c22ad0477af8ac7bd87793b515.jpg",
+        "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/473690/b671a4e1cf0849ec92773e6fcb8803f442c3a7af.jpg",
+        "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/473690/a36ffb8d55ff03ef6fa7d8544b05e96ded91292f.jpg"
+      ]
+    }
+  },
+  {
     "appid": 739630,
     "name": "Phasmophobia",
     "hours": 3.6,
@@ -229,20 +243,6 @@
     "name": "Universe Sandbox",
     "hours": 3.2,
     "header": "https://cdn.cloudflare.steamstatic.com/steam/apps/230290/header.jpg"
-  },
-  {
-    "appid": 473690,
-    "name": "Absolver",
-    "hours": 2.7,
-    "header": "https://cdn.cloudflare.steamstatic.com/steam/apps/473690/header.jpg",
-    "achievements": {
-      "total": 3,
-      "icons": [
-        "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/473690/9f6315054b4ba9c22ad0477af8ac7bd87793b515.jpg",
-        "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/473690/b671a4e1cf0849ec92773e6fcb8803f442c3a7af.jpg",
-        "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/473690/a36ffb8d55ff03ef6fa7d8544b05e96ded91292f.jpg"
-      ]
-    }
   },
   {
     "appid": 108600,
