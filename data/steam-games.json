@@ -44,7 +44,7 @@
   {
     "appid": 1966720,
     "name": "Lethal Company",
-    "hours": 71.7,
+    "hours": 72.9,
     "header": "https://cdn.cloudflare.steamstatic.com/steam/apps/1966720/header.jpg"
   },
   {
@@ -206,15 +206,9 @@
     "header": "https://cdn.cloudflare.steamstatic.com/steam/apps/1419170/header.jpg"
   },
   {
-    "appid": 2881650,
-    "name": "Content Warning",
-    "hours": 4.8,
-    "header": "https://cdn.cloudflare.steamstatic.com/steam/apps/2881650/header.jpg"
-  },
-  {
     "appid": 473690,
     "name": "Absolver",
-    "hours": 3.7,
+    "hours": 5,
     "header": "https://cdn.cloudflare.steamstatic.com/steam/apps/473690/header.jpg",
     "achievements": {
       "total": 3,
@@ -224,6 +218,12 @@
         "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/473690/a36ffb8d55ff03ef6fa7d8544b05e96ded91292f.jpg"
       ]
     }
+  },
+  {
+    "appid": 2881650,
+    "name": "Content Warning",
+    "hours": 4.8,
+    "header": "https://cdn.cloudflare.steamstatic.com/steam/apps/2881650/header.jpg"
   },
   {
     "appid": 739630,
