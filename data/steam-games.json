@@ -44,7 +44,7 @@
   {
     "appid": 1966720,
     "name": "Lethal Company",
-    "hours": 72.9,
+    "hours": 74.5,
     "header": "https://cdn.cloudflare.steamstatic.com/steam/apps/1966720/header.jpg"
   },
   {
@@ -200,15 +200,9 @@
     }
   },
   {
-    "appid": 1419170,
-    "name": "My Singing Monsters",
-    "hours": 5.4,
-    "header": "https://cdn.cloudflare.steamstatic.com/steam/apps/1419170/header.jpg"
-  },
-  {
     "appid": 473690,
     "name": "Absolver",
-    "hours": 5,
+    "hours": 5.7,
     "header": "https://cdn.cloudflare.steamstatic.com/steam/apps/473690/header.jpg",
     "achievements": {
       "total": 3,
@@ -218,6 +212,12 @@
         "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/473690/a36ffb8d55ff03ef6fa7d8544b05e96ded91292f.jpg"
       ]
     }
+  },
+  {
+    "appid": 1419170,
+    "name": "My Singing Monsters",
+    "hours": 5.4,
+    "header": "https://cdn.cloudflare.steamstatic.com/steam/apps/1419170/header.jpg"
   },
   {
     "appid": 2881650,
@@ -249,6 +249,19 @@
     "name": "Project Zomboid",
     "hours": 2.6,
     "header": "https://cdn.cloudflare.steamstatic.com/steam/apps/108600/header.jpg"
+  },
+  {
+    "appid": 1222680,
+    "name": "Need for Speed™ Heat ",
+    "hours": 1.4,
+    "header": "https://cdn.cloudflare.steamstatic.com/steam/apps/1222680/header.jpg",
+    "achievements": {
+      "total": 2,
+      "icons": [
+        "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1222680/b9f89b98918f6a69e91253b977a8e07395474f28.jpg",
+        "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1222680/82a511a3c0a39043f63cf328ee69e43c28c52b77.jpg"
+      ]
+    }
   },
   {
     "appid": 2448970,
