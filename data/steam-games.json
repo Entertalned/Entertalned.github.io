@@ -44,7 +44,7 @@
   {
     "appid": 1966720,
     "name": "Lethal Company",
-    "hours": 74.5,
+    "hours": 75,
     "header": "https://cdn.cloudflare.steamstatic.com/steam/apps/1966720/header.jpg"
   },
   {
@@ -174,14 +174,14 @@
   {
     "appid": 1222680,
     "name": "Need for Speed™ Heat ",
-    "hours": 13.9,
+    "hours": 15,
     "header": "https://cdn.cloudflare.steamstatic.com/steam/apps/1222680/header.jpg",
     "achievements": {
-      "total": 11,
+      "total": 12,
       "icons": [
+        "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1222680/82a511a3c0a39043f63cf328ee69e43c28c52b77.jpg",
         "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1222680/b9f89b98918f6a69e91253b977a8e07395474f28.jpg",
-        "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1222680/b9f89b98918f6a69e91253b977a8e07395474f28.jpg",
-        "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1222680/ae776f422df8dafef4ee99b6822983bc18011a69.jpg"
+        "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1222680/b9f89b98918f6a69e91253b977a8e07395474f28.jpg"
       ]
     }
   },
