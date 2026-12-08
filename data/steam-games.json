@@ -102,6 +102,20 @@
     }
   },
   {
+    "appid": 552520,
+    "name": "Far Cry 5",
+    "hours": 22.4,
+    "header": "https://cdn.cloudflare.steamstatic.com/steam/apps/552520/header.jpg",
+    "achievements": {
+      "total": 21,
+      "icons": [
+        "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/552520/31cb4cd3f69674de4af9d39f52d5e7197613ea1f.jpg",
+        "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/552520/8f04a006bd2ada2873be415ddec1000feb2fd237.jpg",
+        "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/552520/b54bf813c93e505a22bde36f7bdb20a901a01167.jpg"
+      ]
+    }
+  },
+  {
     "appid": 246620,
     "name": "Plague Inc: Evolved",
     "hours": 22,
@@ -112,20 +126,6 @@
         "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/246620/ef9f027b34b1514a13c13a06884dc2497b60a837.jpg",
         "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/246620/54892da76aed7ce33ec199b61c726bccf148ee58.jpg",
         "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/246620/add34a5d580508190d14df94d8cae54c4d76df10.jpg"
-      ]
-    }
-  },
-  {
-    "appid": 552520,
-    "name": "Far Cry 5",
-    "hours": 20.3,
-    "header": "https://cdn.cloudflare.steamstatic.com/steam/apps/552520/header.jpg",
-    "achievements": {
-      "total": 19,
-      "icons": [
-        "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/552520/b54bf813c93e505a22bde36f7bdb20a901a01167.jpg",
-        "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/552520/0a2b14b47a9373ae03aa59e4bfcb4a19bf8088ee.jpg",
-        "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/552520/29eb23b6f798e9b0fc593fbfb6a1b9cbc134f2fc.jpg"
       ]
     }
   },
