@@ -116,6 +116,20 @@
     }
   },
   {
+    "appid": 552520,
+    "name": "Far Cry 5",
+    "hours": 20.3,
+    "header": "https://cdn.cloudflare.steamstatic.com/steam/apps/552520/header.jpg",
+    "achievements": {
+      "total": 19,
+      "icons": [
+        "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/552520/b54bf813c93e505a22bde36f7bdb20a901a01167.jpg",
+        "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/552520/0a2b14b47a9373ae03aa59e4bfcb4a19bf8088ee.jpg",
+        "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/552520/29eb23b6f798e9b0fc593fbfb6a1b9cbc134f2fc.jpg"
+      ]
+    }
+  },
+  {
     "appid": 1468260,
     "name": "Leaf Blower Revolution - Idle Game",
     "hours": 19.4,
@@ -144,20 +158,6 @@
     }
   },
   {
-    "appid": 552520,
-    "name": "Far Cry 5",
-    "hours": 18.1,
-    "header": "https://cdn.cloudflare.steamstatic.com/steam/apps/552520/header.jpg",
-    "achievements": {
-      "total": 17,
-      "icons": [
-        "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/552520/29eb23b6f798e9b0fc593fbfb6a1b9cbc134f2fc.jpg",
-        "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/552520/114c7e1ec249c656759601d9a461f33c5027a71d.jpg",
-        "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/552520/20a24afe07268d5cba289527200a1807df14b40d.jpg"
-      ]
-    }
-  },
-  {
     "appid": 2221490,
     "name": "Tom Clancy's The Division 2",
     "hours": 18.1,
@@ -174,12 +174,12 @@
   {
     "appid": 1222680,
     "name": "Need for Speed™ Heat ",
-    "hours": 15,
+    "hours": 16.3,
     "header": "https://cdn.cloudflare.steamstatic.com/steam/apps/1222680/header.jpg",
     "achievements": {
-      "total": 12,
+      "total": 15,
       "icons": [
-        "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1222680/82a511a3c0a39043f63cf328ee69e43c28c52b77.jpg",
+        "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1222680/b9f89b98918f6a69e91253b977a8e07395474f28.jpg",
         "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1222680/b9f89b98918f6a69e91253b977a8e07395474f28.jpg",
         "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1222680/b9f89b98918f6a69e91253b977a8e07395474f28.jpg"
       ]
