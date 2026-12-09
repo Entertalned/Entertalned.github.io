@@ -214,6 +214,20 @@
     }
   },
   {
+    "appid": 2881650,
+    "name": "Content Warning",
+    "hours": 7.4,
+    "header": "https://cdn.cloudflare.steamstatic.com/steam/apps/2881650/header.jpg",
+    "achievements": {
+      "total": 10,
+      "icons": [
+        "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2881650/440455db0bfcba44bac737141e1b97fd987f06df.jpg",
+        "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2881650/b5210ea253d53dfac080bef5cb6c2aa90671fee7.jpg",
+        "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2881650/0e9deee9b9671aed0af0d76adeeb62e9ef33ce75.jpg"
+      ]
+    }
+  },
+  {
     "appid": 473690,
     "name": "Absolver",
     "hours": 6,
@@ -232,12 +246,6 @@
     "name": "My Singing Monsters",
     "hours": 5.4,
     "header": "https://cdn.cloudflare.steamstatic.com/steam/apps/1419170/header.jpg"
-  },
-  {
-    "appid": 2881650,
-    "name": "Content Warning",
-    "hours": 4.8,
-    "header": "https://cdn.cloudflare.steamstatic.com/steam/apps/2881650/header.jpg"
   },
   {
     "appid": 739630,
