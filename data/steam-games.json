@@ -90,6 +90,20 @@
     }
   },
   {
+    "appid": 552520,
+    "name": "Far Cry 5",
+    "hours": 28.1,
+    "header": "https://cdn.cloudflare.steamstatic.com/steam/apps/552520/header.jpg",
+    "achievements": {
+      "total": 26,
+      "icons": [
+        "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/552520/db02bec74fa9ba187fe20eb1a3d33733bdf51886.jpg",
+        "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/552520/35b2201e7e5a6d458ec4aa9b306d987de3e1780b.jpg",
+        "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/552520/f09ea1e1e427a0ee58a2c92ad1390461a6c6005d.jpg"
+      ]
+    }
+  },
+  {
     "appid": 2524890,
     "name": "Pixel Gun 3D: PC Edition",
     "hours": 27.9,
@@ -98,20 +112,6 @@
       "total": 1,
       "icons": [
         "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2524890/1a850cf286984d333dabc7c2310cb9bd4ec76831.jpg"
-      ]
-    }
-  },
-  {
-    "appid": 552520,
-    "name": "Far Cry 5",
-    "hours": 22.4,
-    "header": "https://cdn.cloudflare.steamstatic.com/steam/apps/552520/header.jpg",
-    "achievements": {
-      "total": 21,
-      "icons": [
-        "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/552520/31cb4cd3f69674de4af9d39f52d5e7197613ea1f.jpg",
-        "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/552520/8f04a006bd2ada2873be415ddec1000feb2fd237.jpg",
-        "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/552520/b54bf813c93e505a22bde36f7bdb20a901a01167.jpg"
       ]
     }
   },
