@@ -76,6 +76,20 @@
     }
   },
   {
+    "appid": 552520,
+    "name": "Far Cry 5",
+    "hours": 30,
+    "header": "https://cdn.cloudflare.steamstatic.com/steam/apps/552520/header.jpg",
+    "achievements": {
+      "total": 28,
+      "icons": [
+        "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/552520/52e1bcf6d4c5c06a6538b3557b0ec839f93b1e3a.jpg",
+        "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/552520/21cfc53a611434650e9fd0563ceee7af4aa4f306.jpg",
+        "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/552520/db02bec74fa9ba187fe20eb1a3d33733bdf51886.jpg"
+      ]
+    }
+  },
+  {
     "appid": 588650,
     "name": "Dead Cells",
     "hours": 29.9,
@@ -86,20 +100,6 @@
         "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/588650/d634329bb6271dd2b1cb38c0a5703364985aea9b.jpg",
         "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/588650/04bc30c324be50a31afe33ad0a5bfe7b389588ff.jpg",
         "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/588650/58a8e13072225ea2321362055f3059fbf6e57a2e.jpg"
-      ]
-    }
-  },
-  {
-    "appid": 552520,
-    "name": "Far Cry 5",
-    "hours": 28.1,
-    "header": "https://cdn.cloudflare.steamstatic.com/steam/apps/552520/header.jpg",
-    "achievements": {
-      "total": 26,
-      "icons": [
-        "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/552520/db02bec74fa9ba187fe20eb1a3d33733bdf51886.jpg",
-        "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/552520/35b2201e7e5a6d458ec4aa9b306d987de3e1780b.jpg",
-        "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/552520/f09ea1e1e427a0ee58a2c92ad1390461a6c6005d.jpg"
       ]
     }
   },
@@ -174,7 +174,7 @@
   {
     "appid": 1222680,
     "name": "Need for Speed™ Heat ",
-    "hours": 17.3,
+    "hours": 17.8,
     "header": "https://cdn.cloudflare.steamstatic.com/steam/apps/1222680/header.jpg",
     "achievements": {
       "total": 15,
