@@ -116,6 +116,20 @@
     }
   },
   {
+    "appid": 1222680,
+    "name": "Need for Speed™ Heat ",
+    "hours": 22.4,
+    "header": "https://cdn.cloudflare.steamstatic.com/steam/apps/1222680/header.jpg",
+    "achievements": {
+      "total": 16,
+      "icons": [
+        "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1222680/82a511a3c0a39043f63cf328ee69e43c28c52b77.jpg",
+        "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1222680/b9f89b98918f6a69e91253b977a8e07395474f28.jpg",
+        "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1222680/b9f89b98918f6a69e91253b977a8e07395474f28.jpg"
+      ]
+    }
+  },
+  {
     "appid": 246620,
     "name": "Plague Inc: Evolved",
     "hours": 22,
@@ -140,20 +154,6 @@
         "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1468260/a24ff9c09a601bd15a19ede0081247c90ac55757.jpg",
         "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1468260/c3f265252fac8dc32f79d2d3be49e982e85afa3b.jpg",
         "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1468260/b53cef89a9c38245773c2a0733b375b34454e2a4.jpg"
-      ]
-    }
-  },
-  {
-    "appid": 1222680,
-    "name": "Need for Speed™ Heat ",
-    "hours": 19.4,
-    "header": "https://cdn.cloudflare.steamstatic.com/steam/apps/1222680/header.jpg",
-    "achievements": {
-      "total": 16,
-      "icons": [
-        "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1222680/82a511a3c0a39043f63cf328ee69e43c28c52b77.jpg",
-        "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1222680/b9f89b98918f6a69e91253b977a8e07395474f28.jpg",
-        "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1222680/b9f89b98918f6a69e91253b977a8e07395474f28.jpg"
       ]
     }
   },
