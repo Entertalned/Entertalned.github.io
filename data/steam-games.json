@@ -230,14 +230,14 @@
   {
     "appid": 473690,
     "name": "Absolver",
-    "hours": 6,
+    "hours": 6.8,
     "header": "https://cdn.cloudflare.steamstatic.com/steam/apps/473690/header.jpg",
     "achievements": {
-      "total": 3,
+      "total": 5,
       "icons": [
-        "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/473690/9f6315054b4ba9c22ad0477af8ac7bd87793b515.jpg",
-        "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/473690/b671a4e1cf0849ec92773e6fcb8803f442c3a7af.jpg",
-        "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/473690/a36ffb8d55ff03ef6fa7d8544b05e96ded91292f.jpg"
+        "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/473690/85bcbcfdb0f2af1925cfd88694fbf7e15b5a502d.jpg",
+        "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/473690/745987e34ea95f99a758053afc48d4478e614568.jpg",
+        "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/473690/9f6315054b4ba9c22ad0477af8ac7bd87793b515.jpg"
       ]
     }
   },
