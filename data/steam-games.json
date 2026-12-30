@@ -104,6 +104,20 @@
     }
   },
   {
+    "appid": 1222680,
+    "name": "Need for Speed™ Heat ",
+    "hours": 29.3,
+    "header": "https://cdn.cloudflare.steamstatic.com/steam/apps/1222680/header.jpg",
+    "achievements": {
+      "total": 21,
+      "icons": [
+        "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1222680/b9f89b98918f6a69e91253b977a8e07395474f28.jpg",
+        "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1222680/b9f89b98918f6a69e91253b977a8e07395474f28.jpg",
+        "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1222680/b9f89b98918f6a69e91253b977a8e07395474f28.jpg"
+      ]
+    }
+  },
+  {
     "appid": 2524890,
     "name": "Pixel Gun 3D: PC Edition",
     "hours": 27.9,
@@ -112,20 +126,6 @@
       "total": 1,
       "icons": [
         "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/2524890/1a850cf286984d333dabc7c2310cb9bd4ec76831.jpg"
-      ]
-    }
-  },
-  {
-    "appid": 1222680,
-    "name": "Need for Speed™ Heat ",
-    "hours": 26.2,
-    "header": "https://cdn.cloudflare.steamstatic.com/steam/apps/1222680/header.jpg",
-    "achievements": {
-      "total": 16,
-      "icons": [
-        "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1222680/82a511a3c0a39043f63cf328ee69e43c28c52b77.jpg",
-        "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1222680/b9f89b98918f6a69e91253b977a8e07395474f28.jpg",
-        "https://steamcdn-a.akamaihd.net/steamcommunity/public/images/apps/1222680/b9f89b98918f6a69e91253b977a8e07395474f28.jpg"
       ]
     }
   },
